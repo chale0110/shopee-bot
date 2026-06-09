@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+logs/
+*.log
+.env
+config.yaml
+calibration.json
+data/learned_replies.json
+dist/
+*.egg-info/

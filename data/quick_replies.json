@@ -1,0 +1,42 @@
+{
+  "greeting": {
+    "triggers": ["halo", "hi", "selamat pagi", "selamat siang", "selamat malam", "pagi", "siang", "malam", "permisi"],
+    "reply": "Halo Kak! Ada yang bisa kami bantu? 😊"
+  },
+  "stock_available": {
+    "triggers": ["ada stock", "ready", "ready kah", "ada barang", "masih ada", "tersedia"],
+    "reply": "Ready Kak, bisa langsung order ya. Stok masih tersedia."
+  },
+  "stock_empty": {
+    "triggers": ["kosong", "habis", "tidak ada", "sold out", "out of stock"],
+    "reply": "Maaf Kak, untuk produk ini sedang kosong. Silakan cek produk lainnya ya."
+  },
+  "price": {
+    "triggers": ["harga", "berapa", "mahal", "murah", "nego", "diskon"],
+    "reply": "Harga sudah sesuai yang tertera di produk ya Kak. Kualitas kami jamin sesuai deskripsi."
+  },
+  "shipping": {
+    "triggers": ["ongkir", "pengiriman", "sampai", "lama", "kirim", "ekspedisi", "berapa lama"],
+    "reply": "Estimasi pengiriman 3-7 hari kerja tergantung lokasi Kak. Kami packing aman dan rapi."
+  },
+  "order_status": {
+    "triggers": ["pesanan saya", "order", "status", "tracking", "resi", "nomor resi", "cek pesanan"],
+    "reply": "Untuk pengecekan pesanan, silakan cek di menu Pesanan Saya ya Kak. Resi akan otomatis terupdate."
+  },
+  "thank_you": {
+    "triggers": ["terima kasih", "makasih", "thanks", "thx", "tq", "ok", "oke", "sip"],
+    "reply": "Sama-sama Kak! Terima kasih sudah order. Jangan lupa kasih bintang 5 ya ⭐⭐⭐⭐⭐"
+  },
+  "complaint": {
+    "triggers": ["rusak", "cacat", "tidak sesuai", "salah", "komplain", "refund", "return"],
+    "reply": "Mohon maaf atas ketidaknyamanannya Kak. Silakan kirim foto produk yang diterima, kami akan bantu proses selanjutnya."
+  },
+  "size_guide": {
+    "triggers": ["ukuran", "size", "besar", "kecil", "panjang", "lebar", "cm", "dimensi"],
+    "reply": "Detail ukuran sudah tercantum di deskripsi produk ya Kak. Silakan dicek sebelum order."
+  },
+  "color_variant": {
+    "triggers": ["warna", "color", "variasi", "pilihan", "varian"],
+    "reply": "Silakan pilih variasi yang tersedia di halaman produk ya Kak. Stok real-time sesuai pilihan."
+  }
+}

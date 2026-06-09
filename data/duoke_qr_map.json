@@ -1,0 +1,267 @@
+{
+  "催下单": {
+    "reply": "Jika Anda memiliki pertanyaan, kami siap membantu, kak. Produk kami semua berkualitas tinggi dengan harga terbaik, dan kami tidak akan mengecewakan Anda.",
+    "group": "购买",
+    "original": "如果你有任何问题，我们愿意帮助，兄弟。我们所有的产品都是最优质的价格，我们不会让你失望。"
+  },
+  "有什么可以帮忙的": {
+    "reply": "Hi selamat datang~! Ada yang bisa kami bantu?",
+    "group": "购买",
+    "original": "朋友，有什么我能帮忙的吗？"
+  },
+  "库存足，今天下单明天发": {
+    "reply": "Stok tersedia, pesanan hari ini akan dikirim besok",
+    "group": "购买",
+    "original": "库存充足，现在下单明天即可发货"
+  },
+  "有video的才能视频": {
+    "reply": "Produk yang ada tanda 'video' bisa menggunakan video call, yang tidak ada tanda tidak bisa ya.",
+    "group": "购买",
+    "original": "标有“视频”标志的产品可以使用视频通话，没有标志的产品不能使用视频通话。"
+  },
+  "问是不是三星正品": {
+    "reply": "Kami adalah merek di bawah naungan Samsung. Semua produk kami telah melewati uji kualitas ketat dari Samsung, dan kami baru mengirimkan barang setelah memastikan semuanya berfungsi normal.",
+    "group": "购买",
+    "original": "我们是三星旗下的品牌。我们所有的产品都通过了三星的严格质量测试，我们只是在确保一切正常运行后才发货。"
+  },
+  "主要功能": {
+    "reply": "Fungsi utama meliputi: mengirim SMS, senter, menelepon, kamera, GPS.",
+    "group": "购买",
+    "original": "主要功能包括：发送短信、手电筒、打电话、相机、GPS。"
+  },
+  "m16功能": {
+    "reply": "Dapat menggunakan kartu SIM, bisa ganti tampilan jam, bisa menelepon, bisa pakai Google Play, Tk, Ins dan wa. Bisa kirim terima pesan wa secara mandiri, tersambung WiFi, serta ada aplikasi perlindungan anak.",
+    "group": "购买",
+    "original": "可以使用SIM卡，可以更改时钟显示，可以拨打电话，可以使用Google Play，Tk，Ins和wa。可以独立发送和接收消息，连接WiFi以及儿童保护应用程序。"
+  },
+  "模型不同功能相同q16最新，x1和s12b热销": {
+    "reply": "Fungsi sama, tampilan berbeda\n\nProduk yang ada tanda 'video' bisa menggunakan video call, yang tidak ada tanda tidak bisa ya.\n\nQ16 adalah model terbaru, Daya tahan baterai lebih lama.tetapi X1 dan S12B adalah model terlaris karena sistemnya lebih lancar.",
+    "group": "购买",
+    "original": "功能都相同，外观不同\n\n标有“视频”标志的产品可以使用视频通话，没有标志的产品不能使用视频通话。\nq16是最新型号，但x1和s12b是热销款式因为系统更流畅"
+  },
+  "下单没付款": {
+    "reply": "Halo, kami melihat Anda sudah melakukan pemesanan tetapi belum menyelesaikan pembayaran. Mohon periksa apakah pembayaran sudah berhasil, ya. Jika ada pertanyaan, jangan ragu untuk menghubungi kami!",
+    "group": "发货",
+    "original": "你好，我们看到您已预订但尚未完成付款。请检查付款是否成功，是的。如果有任何问题，欢迎随时联系我们！"
+  },
+  "下单了退款": {
+    "reply": "Halo teman, kami melihat Anda sudah memesan tapi kemudian membatalkan pesanan. Apakah ada kekhawatiran tertentu?",
+    "group": "购买",
+    "original": "嗨，朋友，我们看到您已经预订了，但后来取消了订单。是否有任何担忧？"
+  },
+  "喜欢可以直接下单": {
+    "reply": "Teman, jika suka bisa langsung pesan ya",
+    "group": "购买",
+    "original": "朋友，如果喜欢可以直接下单哦"
+  },
+  "手表通话功能001": {
+    "reply": "Jam tangan memiliki dua cara untuk melakukan panggilan suara\n1. Menekan tombol untuk menelepon (menggunakan sinyal frekuensi 2G)\n2. Melalui aplikasi Perlindungan Keamanan untuk panggilan suara (menggunakan paket data 4G) jika jam tangan adalah 2G seperti q19, q16, s12b, s1, z1, maka bisa melakukan panggilan suara tetapi tidak bisa video call karena kecepatan internet tidak mencukupi.\nJika jam tangan adalah x1 dan w11, maka video dan suara dapat dilakukan melalui aplikasi Security Guardian (karena menggunakan paket data 4G), tetapi karena tidak mendukung frekuensi 2G,",
+    "group": "购买",
+    "original": "手表有两种方式可以语音通话\n1.按键拨打电话（使用的是2G频段信号）\n2.通过安全守护App来语音通话（使用的是4G网络流量）手表是2G比如q19,q16,s12b,s1,z1, 那么可以语音通话，但是无法视频通话，因为网速不够支撑。\n如果手表是x1和w11，那么可以通过安全守护App实现视频和语音通过（因为用到4G网络流量），但是因为不支持2G频段"
+  },
+  "手表通话功能002": {
+    "reply": "untuk melakukan panggilan telepon, perlu menghubungi layanan pelanggan operator untuk mengaktifkan VoLTE 4G agar dapat melakukan panggilan dengan normal.\nJika jam tangan adalah h9, h10, maka semuanya bisa digunakan",
+    "group": "购买",
+    "original": "所以拨打电话，需要找运营商人工客服开通4G的volte才可以正常拨打电话。\n如果手表是h9,h10，那么都可以使用"
+  },
+  "没有安装wa，但可以用wa里的普通电话": {
+    "reply": "Jam tangan anak tidak punya WA di perangkat, orang tua bisa hubungi anak lewat fitur panggilan telepon di WA hp sendiri, biaya panggilan akan dikenakan tarif pulsa operator seluler. Sama seperti telepon biasa.",
+    "group": "购买",
+    "original": "儿童手表本机没有 WA，家长可在手机 WA 里使用通话功能拨打孩子，通话收取运营商话费。和普通电话一样"
+  },
+  "所有运营商、卡都能用吗": {
+    "reply": "Yang ada label \"video-nya\" adalah 4G, cocok untuk semua operator.\nUntuk yang tidak ada label \"video\", kami merekomendasikan menggunakan kartu SIM im3 karena lebih stabil\nKami menguji kemungkinan kartu yang memiliki sinyal dengan lalu lintas jika Anda berada di daerah Jakarta: im3 adalah 100%, 3 adalah 70%, XL adalah 50%, Telkomsel adalah 70%，kartu lainnya di bawah 20 tidak selalu dapat digunakan",
+    "group": "购买",
+    "original": "有标签的“视频”是4G，适用于所有运营商。\n对于那些没有标签“视频”，我们建议使用im3 SIM卡，因为它更稳定\n我们测试如果您在雅加达地区，有信号有流量的卡的概率：im3为100%，3为70%，XL为50%，其他卡均低于20不一定能使用"
+  },
+  "儿童手表没有wifi": {
+    "reply": "Jam tangan anak tidak memiliki fungsi wifi, hanya jam tangan pintar yang memiliki fungsi wifi, tetapi harga jam tangan pintar adalah 810 ribu.\nJam tangan anak hanya bisa pakai SIM",
+    "group": "购买",
+    "original": "儿童手表没有 WiFi 功能，只有智能手表支持 WiFi，这款智能手表售价 81 万\n儿童手表仅可使用 SIM 卡"
+  },
+  "q16最新，x1和s12b热销": {
+    "reply": "Q16 adalah model terbaru, Daya tahan baterai lebih lama.tetapi X1 dan S12B adalah model terlaris karena sistemnya lebih lancar.",
+    "group": "购买",
+    "original": "q16是最新型号，但x1和s12b是热销款式因为系统更流畅"
+  },
+  "手表日常防水 不能游泳洗澡": {
+    "reply": "Tahan air untuk penggunaan sehari-hari, tetapi tidak disarankan dipakai saat berenang dan mandi",
+    "group": "购买",
+    "original": "防水，适用于日常使用，但不建议在游泳和洗澡时佩戴。"
+  },
+  "电池续航q16更久": {
+    "reply": "Jam tangan umumnya perlu diisi daya setiap hari. Model Q16 daya tahan baterainya lebih lama sedikit.",
+    "group": "购买",
+    "original": "手表通常需要每天充电。Q16型号的电池续航时间稍长一些。"
+  },
+  "2g感谢": {
+    "reply": "Halo teman, terima kasih atas pesanan Anda. Kami akan menyertakan kartu di dalam paket. \nSetelah menerima barang, Anda dapat memindai kode QR di atasnya untuk melihat panduan penggunaan lengkap. \nKami merekomendasikan menggunakan kartu im3 karena sinyalnya paling stabil.\nSemua jam tangan anak yang dijual di Shopee memerlukan pembelian kartu SIM sendiri, mohon maaf.\nsemua perangkat dapat menggunakan kartu SIM, tetapi jam tangan anak-anak tidak dapat menggunakan wa，tetapi bisa melakukan panggilan telepon dan mengirim SMS.\nJam tangan anak tidak memiliki fungsi wifi",
+    "group": "发货",
+    "original": "你好，朋友，感谢您的订单。我们会在包裹中附上卡片。收到货物后，您可以扫描上面的QR码以查看完整的使用说明。我们建议使用im3卡，因为它的信号最稳定。在Shopee上销售的所有儿童手表都需要购买自己的SIM卡，对不起。所有设备都可以使用SIM卡，但孩子们的手表不能使用WA，但可以打电话和发短信。儿童手表没有 WiFi 功能"
+  },
+  "4g感谢": {
+    "reply": "Terima kasih telah memilih kami. Semoga setiap hari Anda bahagia dan segala sesuatu berjalan lancar.Kami telah menaruh kartu panduan penggunaan produk di paket. Anda bisa memindai kodenya dan memilih jam tangan yang sesuai untuk menonton tutorial lengkapnya.\nJam tangan ini bisa untuk video call.\nSemua jam tangan anak yang dijual di Shopee memerlukan pembelian kartu SIM sendiri, mohon maaf.\nsemua perangkat dapat menggunakan kartu SIM, tetapi jam tangan anak-anak tidak dapat menggunakan wa，tetapi bisa melakukan panggilan telepon dan mengirim SMS.\nJam tangan anak tidak memiliki fungsi wifi",
+    "group": "发货",
+    "original": "感谢您选择我们。愿您每日快乐，万事如意。我们已在包装中附上产品使用指南卡片。您可扫描二维码选择合适的腕表，观看完整教程。\n\n在Shopee上销售的所有儿童手表都需要购买自己的SIM卡，对不起。所有设备都可以使用SIM卡，但孩子们的手表不能使用WA，但可以打电话和发短信。儿童手表没有 WiFi 功能"
+  },
+  "智能手表感谢": {
+    "reply": "Terima kasih telah memilih kami. Semoga setiap hari Anda bahagia dan segala sesuatu berjalan lancar. Kami menempatkan instruksi penggunaan produk dalam kemasan untuk melihat tutorial lengkap. Semoga berhasil menggunakannya.",
+    "group": "发货",
+    "original": "感谢您选择我们。希望你每天都快乐，一切顺利。我们将产品使用说明放在包装中，以查看完整的教程。希望你能成功地使用它。"
+  },
+  "短信是语音消息无法打字": {
+    "reply": "Pesan dari jam tangan ini berupa pesan suara, tidak dapat mengetik teks ya.",
+    "group": "售后",
+    "original": "手表的消息是语音消息，无法输入文本。"
+  },
+  "叫他发电话": {
+    "reply": "Teman, tolong kirimkan nomor telepon Anda, kami akan mengirimkannya ke Anda dengan wa, nomor telepon seperti ini: q1q2q3q4q5q6q7",
+    "group": "售后",
+    "original": "朋友请发送您的电话号码我们将用wa发送给您，电话号码这样发：q1q2q3q4q5q6q7"
+  },
+  "卡片教程": {
+    "reply": "Kami telah menaruh kartu panduan penggunaan produk di paket. Anda bisa memindai kodenya dan memilih jam tangan yang sesuai untuk menonton tutorial lengkapnya.",
+    "group": "售后",
+    "original": "我们在包装中放置了产品使用指南卡。您可以扫描代码并选择合适的手表来观看完整的教程。"
+  },
+  "先拍照检查信号or流量": {
+    "reply": "Teman, apakah sinyal dan ikon data seluler sudah muncul di jam tangan?\nboleh tolong foto tampilan jam yang sedang menyala? Untuk saya cek sistemnya dulu, biar bisa kirim video panduan yang tepat. Langsung difoto saja, ya.",
+    "group": "售后",
+    "original": "朋友，手机信号和数据图标是否已经出现在手表上？\n你能帮我拍一张钟的照片吗？让我先检查一下系统，以便我可以发送正确的指导视频。拍照，是的。"
+  },
+  "儿童手表怎么插卡": {
+    "reply": "Cara yang tepat untuk memasukkan kartu untuk jam tangan anak:\n1. Tutup slot harus didorong ke atas. Akan mengklik, mengunci. Tidak mengunci bisa menyebabkan tidak ada sinyal, tidak ada lalu lintas.\n2. Slot kartu adalah slot micro sim, jangan memasang nano sim ke dalamnya.",
+    "group": "售后",
+    "original": "儿童手表的插卡的正确方式：\n1.卡槽盖要向上推。会咔的一声，锁住。没有锁住可能会导致没信号没流量\n2.卡槽是micro sim卡槽，不要把nano sim装进去"
+  },
+  "先检查信号": {
+    "reply": "Teman, silakan isi daya jam tangan hingga penuh terlebih dahulu sebelum memasukkan kartu SIM, dan pastikan kartu SIM terpasang dengan benar serta Anda telah membeli paket pulsa dan kuota data yang aktif, lalu restart jam tangan dan tunggu selama sepuluh menit.\nTunggu sampai di layar jam tangan muncul ikon sinyal dan paket data.",
+    "group": "售后",
+    "original": "朋友，请在插入 SIM 卡之前先将手表充满电，并确保 SIM 卡已正确插入并且您已购买激活的脉冲包和数据配额，然后重新启动手表并等待 10 分钟。"
+  },
+  "sim 检查不行，切换运营商": {
+    "reply": "Operator IM3 disarankan, mungkin tidak tersedia untuk operator lain",
+    "group": "售后",
+    "original": "建议使用 IM3 运营商，其他运营商可能无法使用"
+  },
+  "检查流量": {
+    "reply": "Banyak pembeli tidak dapat menggunakan layanan karena mereka belum membeli paket data yang sudah diaktifkan. Kami menyarankan Anda untuk memasukkan kartu SIM ke dalam ponsel terlebih dahulu dan memeriksa apakah bisa mengakses internet tanpa WiFi.",
+    "group": "售后",
+    "original": "许多购买者无法使用该服务，因为他们尚未购买已激活的数据包。我们建议您首先将SIM卡插入手机，并检查是否可以在没有WiFi的情况下访问互联网。"
+  },
+  "2g拨打电话": {
+    "reply": "Pastikan Anda sudah mengunduh dan memasang aplikasi SeTracker2 di ponsel, lalu mendaftarkan (binding) jam tangan anak serta mengatur daftar kontaknya. Perlu diketahui bahwa jam tangan ini hanya dapat digunakan untuk menelepon nomor-nomor yang telah disimpan dalam daftar kontak tersebut.",
+    "group": "售后",
+    "original": "确保手机下载安装App（SeTracker2），并绑定儿童手表，设置通讯录名单，儿童手表只能拨打通讯录里面储存的号码"
+  },
+  "无法关机/无法关手电": {
+    "reply": "Tidak bisa mematikan perangkat, atau lampu senter tidak bisa dimatikan, karena program secara default tidak memungkinkan mematikan perangkat setelah memasukkan kartu, untuk mencegah orang tua tidak dapat melacak jam tangan anak.\n\nJadi untuk mematikan perangkat, Anda harus menarik kartu keluar terlebih dahulu.",
+    "group": "售后",
+    "original": "无法关机，或者手电筒无法关掉，是因为程序默认插卡后无法关机，防止家长无法定位到儿童手表。\n所以要关机需要把卡拔出来，才能关机。"
+  },
+  "调时间日期": {
+    "reply": "ikuti petunjuk di gambar untuk mengkalibrasi waktu ya.",
+    "group": "售后",
+    "original": "按照图片中的说明来校准时间。"
+  },
+  "安全守护多个家长管一个/一个设备管多个手表": {
+    "reply": "Akun penjaga keamanan dapat masuk ke beberapa perangkat secara bersamaan, yaitu ayah dan ibu dapat masuk ke akun yang sama secara bersamaan untuk mengelola jam tangan anak, sehingga tidak perlu mendaftarkan dua akun.\nSatu akun, juga dapat mengelola jam tangan beberapa anak sekaligus, sudut kiri atas akan memiliki daftar jam tangan",
+    "group": "售后",
+    "original": "安全守护一个账号可以同时登录多个设备，也就是爸爸妈妈可以同时登录同一个账号，来管理儿童手表，这样就不用注册两个账号\n一个账号，也可以同时管理多个孩子的手表，左上角会有一个手表的列表"
+  },
+  "拨打电话出现呼叫转移": {
+    "reply": "Panggilan telepon jika ada petunjuk ini muncul: Transfer panggilan\n\nMasukkan kartu SIM jam tangan Anda ke ponsel dan matikan transfer panggilan.",
+    "group": "售后",
+    "original": "拨打电话，如果有出现这种提示：呼叫转移\n把手表的sim卡，插到手机上，关闭呼叫转移"
+  },
+  "手表无法充电": {
+    "reply": "1. Apakah soket pengisian daya teman sudah dinyalakan?\n2. Ganti kepala pengisian baterai lain kali\n3. Coba gunakan kabel data Android lainnya.\n4. Kabel data sudah dipasang dengan baik (mungkin belum sampai ke dasar，Port pengisian daya pada jam tangan S12B cukup dalam)\nPertama-tama, isi daya jam tangan hingga penuh. Jika hanya diisi selama beberapa menit, daya yang tidak mencukupi dapat menyebabkan sinyal antena lemah, sehingga tidak dapat digunakan.\nJika terus tidak bisa menyala, tekan tombol power lebih lama beberapa saat, terkadang jam tangan tidak akan menyala begitu cepat",
+    "group": "售后",
+    "original": "1.朋友充电插座有没有开？\n2.充电头换一个试试\n3.换一条其他安卓数据线试试下\n4.数据线有没有插好（有可能没插到底部,S12B手表的充电口比较深)\n第一时间要把手表充满电，如果只充几分钟，电量不足，可能会出现天线信号弱的，导致无法使用。\n如果一直无法开机，长按开机键多按住一会，有时候手表会没那么快开机"
+  },
+  "儿童手表安全守护App解绑": {
+    "reply": "Tolong berikan kami IMEI di belakang jam tangan ini\n\nMenunggu kami menyelesaikan operasi,Hari berikutnya baru dilakukan pengikatan",
+    "group": "售后",
+    "original": "朋友请提供手表背后这个imei码给我们\n等待我们操作完成后，第二天再进行绑定"
+  },
+  "儿童手表绑定后提示无法联网": {
+    "reply": "1. Tolong berikan kami IMEI di belakang jam tangan ini\n\nKarena menyelesaikan masalah ini membutuhkan waktu\nTunggu sampai kami memberi tahu Anda bahwa Anda dapat melanjutkan operasi, baru mulailah langkah kedua.\n\n2. SIM jam tangan, pastikan terlebih dahulu sudah membeli paket data, lalu minta pelanggan mengirim SMS dari ponsel ke SIM jam tangan, kemudian restart jam tangan untuk menghubungkan kembali ke jaringan. Isi SMS:\npw,123456,ts#",
+    "group": "售后",
+    "original": "1.朋友请提供手表背后这个imei码给我们\n\n因为搞定这个问题需要一些时间\n等我们通知您可以继续操作了，您再开始第二步操作\n2.手表的SIM，先确保有购买流量套餐，再让客户用手机发送短信到手表的SIM卡，然后重启手表重新联网。短信内容：\npw,123456,ts#"
+  },
+  "手表密码忘了直接重置": {
+    "reply": "Jika kata sandi jam tangan sudah terlupakan, silakan atur ulang jam tangan langsung di aplikasi",
+    "group": "售后",
+    "original": "如果手表密码已忘记，请直接在app中重置手表"
+  },
+  "h9/h10调整手表时间": {
+    "reply": "Di aplikasi Kiddo Connect, temukan opsi ini untuk menyesuaikan waktu",
+    "group": "售后",
+    "original": "在Kiddo Connect APP中找到这个选项就可以调整时间"
+  },
+  "h9/h10无法接听家长电话": {
+    "reply": "Di kedua tempat ini di Kiddo Connect APP, masing-masing adalah nomor SIM jam tangan anak-anak dan nomor ponsel orang tua administrator, saat mengisi, tidak dapat menambahkan 0 di awal, jika tidak akan muncul panggilan ponsel, tidak dapat menelepon ke dalam jam tangan",
+    "group": "售后",
+    "original": "在Kiddo Connect APP的这两个地方，分别是儿童手表的SIM号码和管理员家长的手机号码，在填写的时候，最前面都不能加0，不然会出现手机拨打电话，打不进去手表的情况"
+  },
+  "h9/h10自动关机": {
+    "reply": "H9 dan H10 akan mematikan secara otomatis selama 10 menit tanpa menggunakan kartu untuk menghemat daya.\nIni adalah fungsi yang dilengkapi dengan jam tangan, bukan masalah kualitas jam tangan, setelah memasok kartu tidak akan mati secara otomatis.",
+    "group": "售后",
+    "original": "H9和H10在不插卡的情况下，10分钟会自动关机，为了省电。\n这是手表自带的功能，不是手表质量问题，插卡后是不会自动关机。"
+  },
+  "x1空间不足内存满了": {
+    "reply": "Teman, ikuti langkah-langkah dalam video ini",
+    "group": "售后",
+    "original": "朋友请跟着视频进行操作"
+  },
+  "x1/w11开通VOTLE(001)im3": {
+    "reply": "Operator IM3 membuka votle:\nTelepon: 185\nwa：0855-1000-185\nLaman web secara manual: https://im3.id/portal/id/psindirachatbot\n1. Buka halaman online secara manual\n2. Halaman drop-down, hubungi asisten layanan pelanggan di sudut kanan bawah\n3. Isi nama Anda dan nomor SIM jam tangan anak\n4. Temukan Layanan Pelanggan",
+    "group": "售后",
+    "original": "IM3运营商开通votle：\n人工电话\nWhatsApp电话\n在线网页人工网址\n1.打开在线网页人工\n2.下拉网页，联系右下角，客服助理\n3.填写，你的名字和儿童手表的SIM号码\n4.找到人工客服"
+  },
+  "x1/w11开通VOTLE(003)im3": {
+    "reply": "4. Memberikan informasi penting kepada layanan pelanggan:\n\nNomor SIM jam tangan anak dan lokasi kamu\n\nTolong bantu saya aktifkan fungsi panggilan VoLTE dikartu SIM\n\nPonsel saya sudah diatur untuk mengaktifkan VoLTE,tetapi di sistem backend kalian belum dibuka.\n\nDi 4G tidak muncul simbol atau logo HD\n\nSIM ini buat jam tangan anak yang bisa telepon\n\n5. Setelah dibuka, tunggu 10 menit. Saat jam tangan dimulai kembali, tanda HD akan muncul di samping sinyal 4G. Instruksinya berhasil. Anda bisa menelepon.",
+    "group": "售后",
+    "original": ""
+  },
+  "x1/w11开通VOTLE(001)XL": {
+    "reply": "Operator XL membuka votle:\nTelepon: 817\nWhatsApp：0877-0000-0877\nLaman web secara manual: https://www.xl.co.id/bantuan\nKami telah menguji, kartu baru XL dibuka secara default, tidak perlu mencari layanan pelanggan manual.\nJika tidak ada logo HD, cari layanan pelanggan APP dengan cara IM3.\nBuka halaman online secara manual, drop down untuk menemukan (tindakan serupa dengan tutorial im3 di atas):",
+    "group": "售后",
+    "original": ""
+  },
+  "x1/w11开通VOTLE(001)Telkomsel": {
+    "reply": "Operator Telkomsel membuka votle:\nTelepon: 188\nWhatsApp: 0811-1111-1111 (Veronika, dapat diubah)\nLaman web secara manual:\nhttps://tsel.me/chatva\nhttps://www.telkomsel.com/\nBuka halaman online secara manual, drop down untuk menemukan (tindakan serupa dengan tutorial im3 di atas):",
+    "group": "售后",
+    "original": ""
+  },
+  "x1/w11开通VOTLE最后总结": {
+    "reply": "Fokus pada:\n1. Membuka pengaturan ponsel votle tidak berguna, hanya berguna untuk membuka latar belakang operator.  (Membuka roaming internasional dengan ponsel kami satu fakta, operator harus membuka di belakang meja terlebih dahulu, ponsel akan berguna)\n2.Operator individu atau kartu ponsel lama perlu menghubungi layanan pelanggan untuk membuka\n3.Beberapa operator layanan pelanggan sendiri tidak memahami votle, berpikir ponsel mereka bisa dibuka",
+    "group": "售后",
+    "original": "着重说明：\n1.开通votle手机设置里面开通是没用的，是要运营商后台开通才有用。（跟我们手机开通国际漫游一个道理，要运营商先后台开通，手机再开通才有用）\n2.个别运营商或者旧的手机卡需要联系客服开通\n3.有的运营商的客服自己也没搞懂votle，以为自己手机就能开通"
+  },
+  "X1部分运营商无信号001": {
+    "reply": "Solusi untuk masalah tidak ada sinyal pada beberapa operator:\n\nLakukan sesuai dengan gambar berikut\n\nIsi nama yang berbeda sesuai dengan operator yang berbeda\n\nOperator Telkomsel, harap isi:\nTelkomsel4G\n\nOperator Indosat, silakan isi:\nIndosat4G atau IM34G\n\nOperator XL, harap isi:\nXL4G\n\nOperator Smartfren, silakan isi:\nSmartfren4G\n\nTri, mohon isi:\nTri4G atau Three4G\n\nAxis, mohon isi:\nAxis4G",
+    "group": "售后",
+    "original": "部分运营商无信号的解决办法：\n\n根据不同运营商，填写不同的Name\nTelkomsel运营商，请填写:\nTelkomsel4G\nIndosat运营商，请填写:\nIndosat4G或者IM34G\nXL运营商，请填写:\nXL4G\nSmartfren运营商，请填写:\nSmartfren4G\nTri，请填写:\nTri4G或者Three4G\nAxis，请填写:\nAxis4G"
+  },
+  "X1部分运营商无信号003—001如果是XL运营商": {
+    "reply": "Setelah melakukan pengaturan di atas dengan operator XL, masih tidak ada sinyal, mungkin karena 4G belum diaktifkan di sistem operator.\nMasuk ke aplikasi XL, ikuti langkah-langkah berikut untuk menggunakan jaringan 4G",
+    "group": "售后",
+    "original": "XL这个运营商以上设置后，还是无信号，可能是运营商后台4G没开通\n进入XL的App，根据以下操作即可使用4G网络"
+  },
+  "五星带图": {
+    "reply": "Halo, jika puas dengan barangnya, mohon beri ulasan bintang 5 + foto. Terima kasih banyak! Terima kasih telah memilih kami. Semoga setiap hari Anda bahagia dan segala sesuatu berjalan lancar.",
+    "group": "评价",
+    "original": "您好，如果您对商品满意，请给它一个5星级的评论+照片。非常感谢！感谢您选择我们。希望你每天都快乐，一切顺利。"
+  },
+  "四星": {
+    "reply": "Halo teman! 😊Kami sudah melihat ulasan 4 bintang dari Anda dan sedang mengevaluasi secara detail untuk meningkatkan layanan kami. 🫡Jika Anda merasa puas, boleh minta tolong dibantu ubah bintang 4 menjadi bintang 5?🌟Dukungan kecil kakak sangat berarti untuk perkembangan toko kami, ini akan sangat membantu untuk membuat pelanggan lain lebih percaya! Terima kasih banyak atas dukungannya! ✨",
+    "group": "评价",
+    "original": "嘿，朋友们！ 😊我们已经看到了您的4星级评论，并正在详细评估以改善我们的服务。 🫡如果你满意，你能帮忙把4星变成5星吗？🌟小兄弟的支持对我们商店的发展非常重要，这将有助于让其他客户更加信任！非常感谢您的支持！ ✨"
+  },
+  "问是否能退换货": {
+    "reply": "Sebelum mengirimkan barang, kami selalu merekam video pengiriman untuk memastikan semua berjalan normal. Selama tidak ada kerusakan, barang dapat dikembalikan atau diganti.",
+    "group": "退货",
+    "original": "在发出货物前，我们总是录制发货视频确保货物一切正常。只要没有损坏，就可以退还或更换。"
+  }
+}
