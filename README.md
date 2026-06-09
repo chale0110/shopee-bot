@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/License-MIT-yellow" alt="License">
 </p>
 
-<h1 align="center">OmniSell — Cross‑Border E‑Commerce Automation Platform</h1>
+<h1 align="center">Shopee Bot — 跨境电商全自动运营机器人</h1>
 <p align="center"><b>24/7 autonomous bot for Shopee stores with Indonesian NLP, OCR‑powered quick replies, ad budget orchestration, and flash sale engine.</b></p>
 
 ---
@@ -27,7 +27,7 @@
 
 ```
 ┌─────────────────────────────────────────────────┐
-│                    OmniSell                      │
+│                   Shopee Bot                     │
 ├─────────────────────────────────────────────────┤
 │  main.py                    Entry point          │
 │  config.yaml                All config            │
@@ -145,7 +145,7 @@ duoke:
 
 ad_recharge:
   budget_amount: 50000         # IDR per recharge
-  ad_pin: "050125"             # Payment PIN
+  ad_pin: "YOUR_PIN"           # Payment PIN
   schedules: ["07:30", "14:00", "17:00"]
 
 flash_sale:

@@ -14,7 +14,7 @@ class AdRecharge:
         self.notifier = notifier
         self.config = config.get("ad_recharge", {})
         self.budget = self.config.get("budget_amount", 50000)
-        self.pin = self.config.get("ad_pin", "050125")
+        self.pin = self.config.get("ad_pin", "")
 
     def _c(self, label, fallback=(0, 0)):
         return get_coord(label, fallback)

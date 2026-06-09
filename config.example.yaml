@@ -1,0 +1,46 @@
+# Shopee Bot Configuration
+# Copy this to config.yaml and fill in your values. config.yaml is git-ignored.
+
+telegram:
+  bot_token: "YOUR_BOT_TOKEN"    # from @BotFather
+  chat_id: "YOUR_CHAT_ID"        # from @userinfobot or getUpdates
+
+zhanfu:
+  window_title_keywords: ["Duoke", "Shopee", "BigSeller"]
+
+ad_recharge:
+  enabled: true
+  budget_amount: 50000           # IDR per recharge
+  ad_pin: "YOUR_PIN"             # 6-digit payment PIN
+  schedules: ["07:30", "14:00", "17:00"]
+
+duoke:
+  enabled: true
+  poll_interval_min: 5
+  poll_interval_max: 15
+  work_hours_start: "08:00"
+  work_hours_end: "23:00"
+  max_replies_per_hour: 30
+  min_confidence: 0.15
+
+flash_sale:
+  enabled: true
+  campaign_stock: 5
+  slot_count: 3
+  slot_offset_y: 45
+
+bigseller:
+  enabled: true
+  poll_interval_min: 10
+  poll_interval_max: 20
+
+anti_detect:
+  mouse_speed_min: 0.3
+  mouse_speed_max: 0.8
+  type_speed_min: 50
+  type_speed_max: 150
+  click_delay_min: 0.2
+  click_delay_max: 0.8
+  random_pause_chance: 0.1
+  random_pause_min: 5
+  random_pause_max: 30
